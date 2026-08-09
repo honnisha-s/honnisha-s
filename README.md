@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Honnisha! 
 
-<!--
-**honnisha-s/honnisha-s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Electronics & Communication Engineering student at REVA University
 
-Here are some ideas to get you started:
+ Currently learning Python and exploring programming, electronics, and embedded systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Interested in IoT, robotics, and building practical projects.
+
+##  Skills & Technologies
+
+- Python
+- C/C++
+- Arduino
+- NodeMCU / ESP8266
+- HTML & CSS
+- Git & GitHub
+- MySQL
+
+##  Projects
+
+###  Smart Doorbell Attendance System
+IoT-based attendance system using Arduino Uno, NodeMCU, push buttons, LCD, Wi-Fi, and Google Sheets.
+
+###  Python Learning
+A collection of Python practice programs and mini projects documenting my learning journey.
+
+##  Currently Learning
+
+- Python
+- Robotics
+- Embedded Systems
+- Problem Solving
+
+##  Goals
+
+To keep learning, build meaningful projects, and develop my skills in software and electronics.
