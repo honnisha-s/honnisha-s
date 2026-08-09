@@ -9,10 +9,9 @@
 ##  Skills & Technologies
 
 - Python
-- C/C++
+- C
 - Arduino
 - NodeMCU / ESP8266
-- HTML & CSS
 - Git & GitHub
 - MySQL
 
